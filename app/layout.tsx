@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 
 import { SUDURPASHCHIM_CONFIG } from '@/config/regional';
 import { buildLocalBusinessJsonLd } from '@/lib/seo/jsonld';
@@ -96,7 +97,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           />
         )}
       </head>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
