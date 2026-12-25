@@ -486,7 +486,7 @@ export const Footer: React.FC = () => {
             <span>
               {fs.copyrightText ||
                 siteSettings.footerNotice ||
-                `© ${currentYear} INTEL COMPUTER CENTER (INTEL COMPUTER CENTER & Electronics). All rights reserved.`}
+                `© ${currentYear} INTEL COMPUTER CENTER (INTEL COMPUTER CENTER). All rights reserved.`}
             </span>
           </div>
 
