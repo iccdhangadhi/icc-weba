@@ -323,7 +323,7 @@ export const Footer: React.FC = () => {
               <span>
                 {fs.panNumber
                   ? `Regd. PAN: ${fs.panNumber} • Official Nepal Tax Invoiced`
-                  : 'Regd. PAN: 302910482 • Official Nepal Tax Invoiced'}
+                  : 'Regd. PAN: 304341568 • Official Nepal Tax Invoiced'}
               </span>
             </div>
           </div>
